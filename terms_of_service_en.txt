@@ -1,4 +1,4 @@
-Last updated: 2026-07-09
+Last updated: 2026-11-27
 
 1. ACCEPTANCE OF TERMS
 By downloading or using the Storyboard GO application, you agree to these Terms of Service. If you disagree with any part of these terms, you may not use the application.
@@ -14,9 +14,11 @@ Storyboard GO is a mobile application tool for creating storyboards and animatic
 - Watermarks: The application may append a promotional watermark to your exported files. This watermark is part of the App Content and is applied solely as a branding overlay. Its presence does not transfer any ownership rights of your original creations to us.
 - Website Resources: Any sample project files (.sgo), animatics, or multimedia content provided for download on our website are provided solely for educational and demonstration purposes. You do not acquire any copyright to these files. You may not resell, redistribute, or use the artwork contained within them for commercial purposes.
 
-4. ADVERTISEMENTS AND APP LIMITS
+4. ADVERTISEMENTS, APP LIMITS AND PROMOTIONS
 - The app may be supported by advertising.
 - You may be required to watch an advertisement to unlock certain features within the app (e.g., to create additional projects, add more panels, use more layers, or export your work in various formats including PDF, PNG, MP4, and SGO).
+- The app may periodically offer promotional campaigns (such as visiting or joining our official community channels to receive extra bonus panels). Such promotional bonuses are offered on an "until further notice" basis and we reserve the right to modify, pause, or discontinue them at any time.
+- Because the app does not use cloud user accounts, unlocked bonus statuses and limits are stored exclusively locally on your device. Bonuses do not transfer automatically across separate devices and may be lost if you uninstall the application or clear app data.
 
 5. AVAILABILITY
 Storyboard GO is available in select countries and regions. We do not guarantee availability, full functionality, or localized support in all jurisdictions.
