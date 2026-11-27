@@ -1,4 +1,4 @@
-Ostatnia aktualizacja: 2026-07-09
+Ostatnia aktualizacja: 2026-11-27
 
 1. AKCEPTACJA WARUNKÓW
 Pobierając lub korzystając z aplikacji Storyboard GO, wyrażasz zgodę na niniejszy Regulamin. Jeśli nie zgadzasz się z jakąkolwiek częścią tych warunków, nie możesz korzystać z aplikacji.
@@ -14,9 +14,11 @@ Storyboard GO to mobilna aplikacja służąca do tworzenia storyboardów i anima
 - Znaki Wodne (Watermarks): Aplikacja może dodawać promocyjny znak wodny do wyeksportowanych plików. Znak wodny stanowi Zawartość Aplikacji i jest stosowany wyłącznie w celach promocyjnych. Jego obecność na wyeksportowanym dokumencie w żaden sposób nie odbiera Ci praw do Twoich oryginalnych dzieł.
 - Materiały ze Strony WWW: Wszelkie przykładowe pliki projektów (.sgo), animatiki oraz treści multimedialne udostępniane do pobrania na naszej stronie internetowej są dostarczane wyłącznie w celach edukacyjnych i demonstracyjnych. Użytkownik nie nabywa do nich żadnych praw autorskich. Zabrania się ich odsprzedaży, redystrybucji oraz komercyjnego wykorzystywania zawartych w nich grafik.
 
-4. REKLAMY I LIMITY W APLIKACJI
+4. REKLAMY, LIMITY I PROMOCJE W APLIKACJI
 - Aplikacja wspierana jest przez wyświetlanie reklam.
 - Możesz zostać poproszony o obejrzenie reklamy w celu odblokowania pewnych funkcji w aplikacji (np. aby stworzyć dodatkowe projekty, dodać więcej paneli, korzystać z większej liczby warstw lub wyeksportować swoją pracę w różnych formatach, w tym PDF, PNG, MP4 i SGO).
+- Aplikacja może okresowo oferować akcje promocyjne (np. możliwość odwiedzenia lub dołączenia do naszych oficjalnych kanałów społecznościowych w celu otrzymania dodatkowych bonusowych paneli). Bonusy te mają charakter uznaniowy i tymczasowy („do odwołania”) — zastrzegamy sobie prawo do ich zmiany, zawieszenia lub wycofania w dowolnym momencie.
+- Ze względu na brak systemu kont użytkownika w chmurze, stan odblokowanych bonusów oraz limitów zapisywany jest wyłącznie lokalnie na danym urządzeniu. Bonusy nie przenoszą się automatycznie między różnymi urządzeniami i mogą zostać utracone po odinstalowaniu aplikacji lub wyczyszczeniu jej danych.
 
 5. DOSTĘPNOŚĆ
 Storyboard GO jest dostępne w wybranych krajach i regionach. Nie gwarantujemy dostępności, pełnej funkcjonalności ani zlokalizowanego wsparcia we wszystkich jurysdykcjach.
