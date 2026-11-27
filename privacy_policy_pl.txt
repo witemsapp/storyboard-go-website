@@ -1,4 +1,4 @@
-Ostatnia aktualizacja: 2026-07-04
+Ostatnia aktualizacja: 2026-11-27
 
 1. WSTĘP
 Witamy w Storyboard GO. Szanujemy Twoją prywatność i zobowiązujemy się do ochrony Twoich danych osobowych. Niniejsza polityka prywatności ma na celu poinformowanie Cię, w jaki sposób dbamy o Twoje dane podczas korzystania z naszej aplikacji oraz strony internetowej.
@@ -13,6 +13,7 @@ Email: contact@storyboardgo.com
 - Lokalne Dane Aplikacji: Wszystkie Twoje projekty, rysunki i metadane są zapisywane lokalnie na Twoim urządzeniu. Nie przechowujemy ani nie przesyłamy Twoich projektów na nasze serwery.
 - Strona WWW & Beta Testy: Jeśli zapiszesz się na zamknięte testy beta za pośrednictwem naszej strony, zbieramy Twój adres e-mail. Dane te są bezpiecznie przetwarzane przez naszego dostawcę usług pocztowych (MailerLite) wyłącznie w celu informowania o testach beta i aktualizacjach aplikacji.
 - Dane Gromadzone Automatycznie: Partner reklamowy naszej aplikacji (Google AdMob) może automatycznie gromadzić określone informacje, w tym adres IP, identyfikator urządzenia, identyfikatory reklamowe oraz statystyki użytkowania w celu dostarczania trafnych reklam.
+- Lokalne Bonusy i Odnośniki Społecznościowe: Aplikacja może zawierać odnośniki do naszych oficjalnych kanałów w serwisach zewnętrznych (takich jak Discord, Instagram, YouTube, TikTok, Reddit, Facebook, X). Nie pobieramy ani nie zbieramy żadnych danych z Twoich profili na tych platformach. Informacja o odebranych bonusach (np. dodatkowych panelach) zapisywana jest wyłącznie lokalnie w pamięci Twojego urządzenia i nie jest powiązana z żadnym kontem użytkownika.
 
 4. PODSTAWA PRAWNA PRZETWARZANIA (RODO)
 Przetwarzamy Twoje dane osobowe w oparciu o następujące podstawy prawne:
@@ -31,8 +32,9 @@ Aby funkcjonować prawidłowo, aplikacja żąda następujących uprawnień:
 7. USŁUGI STRON TRZECICH (REKLAMY)
 Używamy Google AdMob do wyświetlania reklam. AdMob może używać identyfikatorów urządzeń i plików cookie w celu wyświetlania spersonalizowanych reklam.
 Korzystamy również z MailerLite do przetwarzania komunikacji mailowej z testami beta.
+Po przejściu za pomocą odnośnika do zewnętrznego serwisu społecznościowego obowiązują polityki prywatności i regulaminy dostawcy danej platformy.
 - Użytkownicy z UE (RODO): Będziesz poproszony o wyraźną zgodę na otrzymywanie reklam spersonalizowanych poprzez formularz zgody. Możesz wycofać tę zgodę w dowolnym momencie.
-- Użytkownicy z USA (CCPA/CPRA): Masz prawo zrezygnować ze "sprzedaży" lub "udostępniania" swoich danych osobowych wykorzystywanych do reklamy ukierunkowanej.
+- Użytkownicy z USA (CCPA/CPRA): Masz prawo zrezygnować z "sprzedaży" lub "udostępniania" swoich danych osobowych wykorzystywanych do reklamy ukierunkowanej.
 
 8. MIĘDZYNARODOWE TRANSFERY DANYCH
 Twoje dane mogą być przesyłane i przetwarzane na serwerach zlokalizowanych poza Twoim krajem zamieszkania, w tym w Stanach Zjednoczonych, przez naszych zaufanych dostawców (Google, MailerLite). Dostawcy ci stosują odpowiednie zabezpieczenia, w tym unijno-amerykańskie ramy prywatności danych oraz Standardowe Klauzule Umowne.
