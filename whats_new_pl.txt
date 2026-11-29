@@ -1,4 +1,9 @@
 VIDEO: https://www.youtube.com/shorts/S0rwM-b-6LM
+
+⚠️ Ważne przypomnienie: Rób kopie zapasowe! ⚠️
+
+Ponieważ aplikacja jest stale rozwijana, podczas pracy nad dużymi projektami mogą zdarzyć się nieoczekiwane błędy. Bardzo proszę – regularnie eksportuj projekty, na których Ci zależy, do formatu .SGO! Taki plik zapisuje wszystkie panele, warstwy i audio, dzięki czemu w razie jakiejkolwiek awarii zawsze bezpiecznie odzyskasz swoją pracę.
+
 Cześć! 
 Fajnie, że tutaj jesteś!
 
