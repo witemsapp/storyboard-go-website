@@ -1,8 +1,14 @@
 VIDEO: https://www.youtube.com/shorts/S0rwM-b-6LM
+
+⚠️ Important Reminder: Back Up Your Projects! ⚠️
+Since Storyboard GO is constantly evolving, unexpected bugs can still happen—especially with larger projects. Please make sure to regularly export backups of any work you care about in the .SGO format! Saving as an .SGO file keeps all your panels, layers, and audio intact, ensuring you can always safely recover your project if anything goes wrong
+
 Hey there! 
 Awesome to have you here!
 
 As the solo creator behind this app, there's still plenty of work ahead, so I truly apologize for any bugs or quirks you might run into. Thank you so much for your support!
+Hello there!
+It's great to have you here with us!
 
 I warmly invite you to share your feedback, report issues, and drop feature ideas on our Discord community. Together, we're building the ultimate mobile storyboard tool! Warm regards, ~Wit 🧡
 
