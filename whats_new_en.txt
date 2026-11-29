@@ -1,6 +1,7 @@
 VIDEO: https://www.youtube.com/shorts/S0rwM-b-6LM
 
 ⚠️ Important Reminder: Back Up Your Projects! ⚠️
+
 Since Storyboard GO is constantly evolving, unexpected bugs can still happen—especially with larger projects. Please make sure to regularly export backups of any work you care about in the .SGO format! Saving as an .SGO file keeps all your panels, layers, and audio intact, ensuring you can always safely recover your project if anything goes wrong
 
 Hey there! 
